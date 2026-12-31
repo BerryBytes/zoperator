@@ -347,7 +347,7 @@ var _ = Describe("Manager", Ordered, func() {
 				Spec: myoperatorv1alpha1.UserConfigSpec{
 					Identity: myoperatorv1alpha1.Identity{
 						Username: "testuser",
-						Contact:  "test@example.com",
+						Contact:  "test@gmail.com",
 						Groups:   []string{"viewer"},
 					},
 					Permissions: myoperatorv1alpha1.Permissions{
@@ -383,7 +383,7 @@ var _ = Describe("Manager", Ordered, func() {
 			err := k8sClient.Create(context.Background(), testUserConfig)
 			Expect(err).NotTo(HaveOccurred(), "Failed to create UserConfig resource via API")
 
-			userConfigNamespace := fmt.Sprintf(testUserConfig.Name)
+			userConfigNamespace := testUserConfig.Name
 
 			By("Verifying the UserConfig resource is created")
 			Eventually(func(g Gomega) {

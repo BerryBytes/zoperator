@@ -33,7 +33,7 @@ type Identity struct {
 	Groups []string `json:"groups,omitempty"`
 
 	// Contact is the user's email address for communication.
-	// +kubebuilder:validation:Pattern=^(?!.*\.\.)(?!\.)([\w\.]+)(?<!\.)@gmail\.com$
+	// +kubebuilder:validation:Pattern=^\w+(\.\w+)*@gmail\.com$
 
 	Contact string `json:"contact"`
 
