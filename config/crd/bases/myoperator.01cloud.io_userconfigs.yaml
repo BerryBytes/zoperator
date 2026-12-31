@@ -55,7 +55,7 @@ spec:
                   details
                 properties:
                   contact:
-                    pattern: ^(?!.*\.\.)(?!\.)([\w\.]+)(?<!\.)@gmail\.com$
+                    pattern: ^\w+(\.\w+)*@gmail\.com$
                     type: string
                   groups:
                     description: Groups represent user's group membership with predefined
